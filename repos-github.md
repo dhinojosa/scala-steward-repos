@@ -266,6 +266,7 @@
 - delimobil/cabbit
 - DFiantHDL/DFHDL
 - dfiantworks/scalapptainer
+- dhinojosa/cukes4cats
 - dieproht/matr
 - dieproht/molly
 - dimitarg/weaver-test-extra
